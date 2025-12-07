@@ -1,0 +1,16 @@
+{
+  "name": "intent-inferrer-challenge-tests",
+  "version": "1.0.0",
+  "description": "Test suite for Intent Inferrer challenge",
+  "scripts": {
+    "test": "bun test",
+    "test:unit": "bun test tests/unit",
+    "test:integration": "bun test tests/integration"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "bun": "^1.2.0",
+    "zod": "^3.22.0"
+  }
+}
+
